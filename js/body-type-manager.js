@@ -16,6 +16,7 @@ const FORCED_FEATURES = {
     cat: ['cat-nose', 'gill-whiskers-or-feathers'],
     denobulan: ['denobulan-ridges'],
     ferengi: ['ferengi-brow'],
+    jemhadar: ['jem-hadar-head-spikes'],
     kelpien: ['kelpien-lines'],
     reman: ['reman-nose'],
     tellarite: ['gill-whiskers-or-feathers'],
@@ -32,7 +33,8 @@ const FORCED_FEATURES = {
  */
 const SPECIES_EARS = {
     vulcan: 'pointy',
-    reman: 'pointy'
+    reman: 'pointy',
+    jemhadar: 'none'
 }
 
 /**
@@ -66,6 +68,18 @@ export class BodyTypeManager {
         if (specify === 'vulcan') {
             if (elements.vulcanRomulanVCheck.checked) {
                 forced.push('north-romulan-v')
+            }
+        }
+
+        if (specify === 'jemhadar') {
+            if (elements.jemhadarKetracelCheck.checked) {
+                forced.push('ketracel-white-tube')
+            }
+        }
+
+        if (specify === 'benzite') {
+            if (elements.benziteBreatherCheck.checked) {
+                forced.push('benzite-breather')
             }
         }
 
@@ -111,7 +125,10 @@ export class BodyTypeManager {
         const forcedOptions = forcedValues
             .filter(v => !selectedValues.has(v))
             .map(v => {
-                const opt = elements.headFeatureSelect.querySelector(`option[value="${v}"]`)
+                const opt = elements.headFeatureSelect.querySelector(`option[value="${v}"]`) ??
+                    elements.jewelrySelect.querySelector(`option[value="${v}"]`) ??
+                    elements.eyewearFeatureSelect.querySelector(`option[value="${v}"]`) ??
+                    elements.hatFeatureSelect.querySelector(`option[value="${v}"]`)
                 return opt instanceof HTMLOptionElement ? opt : null
             })
             .filter(opt => opt !== null)

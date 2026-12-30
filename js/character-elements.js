@@ -192,6 +192,16 @@ export class CharacterElements {
     /**
      * @type {HTMLInputElement}
      */
+    benziteBreatherCheck
+
+    /**
+     * @type {HTMLInputElement}
+     */
+    jemhadarKetracelCheck
+
+    /**
+     * @type {HTMLInputElement}
+     */
     saveBGCheck
 
     /**
@@ -246,6 +256,8 @@ export class CharacterElements {
         this.tellariteNoseSelect = getSelectElement('tellarite-nose-select')
         this.tellariteTusksCheck = getInputElement('tellarite-tusks-check')
         this.vulcanRomulanVCheck = getInputElement('vulcan-romulan-v-check')
+        this.benziteBreatherCheck = getInputElement('benzite-breather-check')
+        this.jemhadarKetracelCheck = getInputElement('jemhadar-ketracel-check')
 
         this.facialHairSelect = getSelectElement('facial-hair-select')
 
@@ -319,6 +331,8 @@ export class CharacterElements {
             this.tellariteNoseSelect,
             this.tellariteTusksCheck,
             this.vulcanRomulanVCheck,
+            this.benziteBreatherCheck,
+            this.jemhadarKetracelCheck,
             this.characterNameInput
         ]
     }

@@ -22,6 +22,7 @@
             <option value="humanoid" specify="vulcan" body-colors-filter="human">Vulcan / Romulan / Kellerun</option>
             <option value="humanoid" specify="reman" body-colors-filter="reman">Reman</option>
             <option value="humanoid" specify="zakdorn" body-colors-filter="human">Zakdorn</option>
+            <option value="humanoid" specify="jemhadar" body-colors-filter="jemhadar">Jem'Hadar</option>
             <option value="humanoid">Custom</option>
         </optgroup>
         <optgroup label="Other">
@@ -111,6 +112,9 @@
                 <optgroup label="Tilikaal" filtergroup="tilikaal" hidden-until-filter>
                     <option value="#00B8E9">Light Blue</option>
                 </optgroup>
+                <optgroup label="Jem'Hadar" filtergroup="jemhadar" hidden-until-filter>
+                    <option value="#8E9497">Grey</option>
+                </optgroup>
                 <optgroup label="Alien">
                     <option value="#41AACC" class="non-cetaceous non-sukhabelan non-qofuari">Andorian</option>
                     <option value="#B6AEAC" class="non-cetaceous non-sukhabelan non-qofuari">Aenar</option>
@@ -141,7 +145,7 @@
 
     <h3 class="non-exocomp non-qofuari non-specify-reman">Physical Attributes</h3>
 
-    <group class="humanoid-only non-specify-ferengi non-specify-reman">
+    <group class="humanoid-only non-specify-ferengi non-specify-reman non-specify-jemhadar">
         <label for="ear-select">Ears</label>
         <select id="ear-select" aria-label="Ear type">
             <option value="none">None</option>
@@ -195,6 +199,20 @@
         <label class="check-label">
             <input type="checkbox" id="vulcan-romulan-v-check" />
             North Romulan V Forehead
+        </label>
+    </group>
+
+    <group class="humanoid-only specify-benzite-only">
+        <label class="check-label">
+            <input type="checkbox" id="benzite-breather-check" checked />
+            Benzite Breather
+        </label>
+    </group>
+
+    <group class="humanoid-only specify-jemhadar-only">
+        <label class="check-label">
+            <input type="checkbox" id="jemhadar-ketracel-check" checked />
+            Ketracel White Tube
         </label>
     </group>
 

@@ -1,0 +1,13 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<!-- Created using Krita: https://krita.org -->
+<svg xmlns="http://www.w3.org/2000/svg" 
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:krita="http://krita.org/namespaces/svg/krita"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    width="512pt"
+    height="512pt"
+    viewBox="0 0 512 512">
+<defs/>
+<ellipse id="shape0" transform="translate(312, 347)" rx="23.5" ry="24" cx="23.5" cy="24" fill="#0c0805" fill-rule="evenodd"/><ellipse id="shape1" transform="translate(321.771760154739, 351.800773694391)" rx="14" ry="14.5" cx="14" cy="14.5" fill="#424242" fill-rule="evenodd"/><path id="shape2" transform="translate(285.844526105091, 274.22152925216)" fill="#ffffff" fill-rule="evenodd" stroke-opacity="0.509804" stroke="#e0e0e0" stroke-width="6" stroke-linecap="square" stroke-linejoin="bevel" d="M3.87308 4.34133C17.1108 0.232236 28.8554 -0.959898 39.1071 0.764931C54.4846 3.35217 72.9663 10.2256 76.0058 28.111C78.0321 40.0346 70.2387 62.7568 52.6255 96.2775C49.0702 98.5439 46.4872 96.9552 44.4437 93.2272C57.711 60.7885 63.1387 39.7499 60.7267 30.1114C57.1087 15.6536 51.8836 14.9205 38.4167 13.1127C29.4388 11.9076 17.6401 14.8064 3.02061 21.8092C-1.13154 19.1473 -1.14724 7.46284 3.87308 4.34133Z" sodipodi:nodetypes="czzcczzcc"/>
+</svg>

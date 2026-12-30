@@ -20,6 +20,7 @@ export const tooltipData = {
         cat: 'Feline humanoids such as Caitians and Kzinti. They feature cat-like ears, noses, and whiskers.',
         denobulan: 'Species with horizontal facial ridges. Denobulans are known for their optimistic nature and practice of polygamy.',
         ferengi: 'Species with large lobed ears and pronounced brow ridges. Ferengi culture revolves around commerce and the Rules of Acquisition.',
+        jemhadar: "Genetically engineered soldier species bred to serve the Dominion. Jem'Hadar are born into servitude and require Ketracel-White to survive.",
         kelpien: 'Tall species with distinctive facial ganglia. Kelpiens evolved as a prey species with heightened threat awareness.',
         klingon: 'Warrior species with pronounced cranial ridges. Klingons value honor above all and are one of the great powers of the galaxy.',
         orion: 'Green-skinned species known for their syndicate and animal magnetism. Orion skin tones range from light to dark green and even blue-green.',
@@ -83,7 +84,8 @@ export const tooltipData = {
         'vin-shari-neck': 'Neck ridges of the VinShari species',
         'denobulan-ridges': 'Facial ridges that run horizontally. Denobulans are optimistic and practice polygamy.',
         'north-romulan-v': 'V-shaped forehead ridge seen in some Romulan lineages',
-        'kelpien-lines': 'Distinctive ganglia and facial features. Kelpiens evolved as a prey species with heightened threat awareness.'
+        'kelpien-lines': 'Distinctive ganglia and facial features. Kelpiens evolved as a prey species with heightened threat awareness.',
+        'jem-hadar-head-spikes': "Rows of bony spikes along the scalp. A defining trait of the Jem'Hadar, engineered soldiers of the Dominion."
     },
 
     jewelry: {
@@ -94,6 +96,7 @@ export const tooltipData = {
         'ocular-implant-r': 'Cybernetic eye implant on right side, like some Borg technology',
         'vulcan-cybernetic-implant': 'Cybernetic implant similar to Ensign Rutherford\'s from Lower Decks',
         'benzite-breather': 'Breathing apparatus required by some Benzites in standard atmospheres',
+        'ketracel-white-tube': "Tube containing Ketracel-White, the drug Jem'Hadar soldiers require to survive and that the Dominion uses to control them.",
         'orion-head-bolting': 'Decorative head bolts worn by some Orions',
         'rimmer-h': 'Hologram indicator "H" on forehead from sci-fi sitcom Red Dwarf',
         'forehead-coin': 'Decorative coin or medallion worn on the forehead, such as Jaffa from Stargate SG-1',

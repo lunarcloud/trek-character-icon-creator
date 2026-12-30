@@ -331,6 +331,12 @@ export class Randomizer {
         if (elements.vulcanRomulanVCheck.checkVisibility()) {
             elements.vulcanRomulanVCheck.checked = Math.random() > 0.5
         }
+        if (elements.benziteBreatherCheck.checkVisibility()) {
+            elements.benziteBreatherCheck.checked = Math.random() > 0.5
+        }
+        if (elements.jemhadarKetracelCheck.checkVisibility()) {
+            elements.jemhadarKetracelCheck.checked = Math.random() > 0.5
+        }
 
         // Randomize body and hair colors from visible presets
         randomizeColorFromPresets(colorManager.bodyColorPicker, colorManager.bodyColorSelect)

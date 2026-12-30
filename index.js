@@ -504,6 +504,8 @@ export class IndexController {
             tellariteNose: this.#elements.tellariteNoseSelect.value,
             tellariteTusks: this.#elements.tellariteTusksCheck.checked,
             vulcanRomulanV: this.#elements.vulcanRomulanVCheck.checked,
+            benziteBreather: this.#elements.benziteBreatherCheck.checked,
+            jemhadarKetracel: this.#elements.jemhadarKetracelCheck.checked,
             headFeatures: Array.from(this.#elements.headFeatureSelect.selectedOptions).map(o => o.value),
             jewelry: Array.from(this.#elements.jewelrySelect.selectedOptions).map(o => o.value),
             hat: this.#elements.hatFeatureSelect.value,
@@ -626,6 +628,12 @@ export class IndexController {
         }
         if (typeof config.vulcanRomulanV === 'boolean') {
             this.#elements.vulcanRomulanVCheck.checked = config.vulcanRomulanV
+        }
+        if (typeof config.benziteBreather === 'boolean') {
+            this.#elements.benziteBreatherCheck.checked = config.benziteBreather
+        }
+        if (typeof config.jemhadarKetracel === 'boolean') {
+            this.#elements.jemhadarKetracelCheck.checked = config.jemhadarKetracel
         }
 
         // Apply head features (multi-select)

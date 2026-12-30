@@ -165,6 +165,7 @@ body {
   &.specify-cat [class*="specific-"]:not(.specific-cat),
   &.specify-denobulan [class*="specific-"]:not(.specific-denobulan),
   &.specify-ferengi [class*="specific-"]:not(.specific-ferengi),
+  &.specify-jemhadar [class*="specific-"]:not(.specific-jemhadar),
   &.specify-kelpien [class*="specific-"]:not(.specific-kelpien),
   &.specify-klingon [class*="specific-"]:not(.specific-klingon),
   &.specify-orion [class*="specific-"]:not(.specific-orion),
@@ -179,12 +180,15 @@ body {
   &.specify-breen .non-specify-breen,
   &.specify-bolian .non-specify-bolian,
   &.specify-ferengi .non-specify-ferengi,
+  &.specify-jemhadar .non-specify-jemhadar,
   &.specify-kelpien .non-specify-kelpien,
   &.specify-klingon .non-specify-klingon,
   &.specify-reman .non-specify-reman,
   &:not(.specify-klingon) .specify-klingon-only,
   &:not(.specify-tellarite) .specify-tellarite-only,
   &:not(.specify-vulcan) .specify-vulcan-only,
+  &:not(.specify-benzite) .specify-benzite-only,
+  &:not(.specify-jemhadar) .specify-jemhadar-only,
   &.no-uniform-color #uniform-color-section {
     display: none;
     visibility: hidden;
